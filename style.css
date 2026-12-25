@@ -75,7 +75,7 @@ footer[id],
 
 /* ===== header dan navigasi ===== */
 .navbar {
-    background-color: rgba(4, 75, 174, 0.96);
+    background-color: var(--biru-utama);
     padding: 12px 5%;
     display: flex;
     justify-content: space-between;
